@@ -1,4 +1,4 @@
-[![TurboDocx](https://raw.githubusercontent.com/TurboDocx/html-to-docx/main/banner.png)](https://www.turbodocx.com)
+[![TurboDocx documents, signatures and quotes](https://raw.githubusercontent.com/TurboDocx/.github/main/profile/banner.png)](https://www.turbodocx.com)
 
 ## Hi there 👋
 
